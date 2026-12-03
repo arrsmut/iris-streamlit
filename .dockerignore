@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+train_model.py
+.git/
+.idea/
+.vscode/
+tests/
+.github/
+.pytest_cache/
